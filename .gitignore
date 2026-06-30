@@ -1,0 +1,21 @@
+# dependencies
+node_modules
+
+# build output
+dist
+.output
+.nitro
+.vinxi
+.tanstack
+
+# logs
+*.log
+npm-debug.log*
+
+# env / secrets
+.env
+.env.*
+
+# OS / editor junk
+.DS_Store
+.vscode
